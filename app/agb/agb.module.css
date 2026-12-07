@@ -1,0 +1,122 @@
+.hero {
+  background-color: var(--dark);
+  padding: calc(var(--nav-height, 80px) + var(--space-lg)) var(--space-md) var(--space-lg);
+  text-align: center;
+}
+
+.heroContent {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.heroContent h1 {
+  color: var(--warm-white);
+  font-style: italic;
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  margin-bottom: var(--space-xs);
+}
+
+.heroContent p {
+  margin: 0 auto;
+  color: rgba(253, 251, 247, 0.7);
+}
+
+.body {
+  background-color: var(--warm-white);
+  padding: var(--space-xl) var(--space-md);
+}
+
+.inner {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.langNote {
+  background-color: var(--cream);
+  border-left: 2px solid var(--sand);
+  padding: 1rem 1.25rem;
+  font-size: 0.9rem;
+  color: var(--brown);
+  margin-bottom: var(--space-lg);
+}
+
+.provider {
+  font-style: normal;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: var(--dark);
+  margin-bottom: var(--space-lg);
+}
+
+.section {
+  margin-bottom: var(--space-lg);
+}
+
+.section h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-style: italic;
+  margin-bottom: var(--space-sm);
+}
+
+.section p {
+  max-width: none;
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--dark);
+  margin-bottom: 1rem;
+}
+
+.tableWrap {
+  overflow-x: auto;
+  margin: var(--space-sm) 0 var(--space-md);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.table th {
+  text-align: left;
+  font-weight: 500;
+  font-size: 0.75rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--warm-white);
+  background-color: var(--olive);
+  padding: 0.75rem 1rem;
+}
+
+.table td {
+  padding: 0.65rem 1rem;
+  border-bottom: 1px solid rgba(200, 185, 154, 0.35);
+  color: var(--dark);
+}
+
+.table tbody tr:nth-child(even) td {
+  background-color: var(--cream);
+}
+
+.table td:last-child,
+.table th:last-child {
+  white-space: nowrap;
+}
+
+.stand {
+  font-size: 0.85rem;
+  color: var(--brown);
+  padding-top: var(--space-sm);
+  border-top: 1px solid rgba(200, 185, 154, 0.35);
+}
+
+@media (max-width: 768px) {
+  .body {
+    padding: var(--space-lg) var(--space-sm);
+  }
+
+  .table th,
+  .table td {
+    padding: 0.55rem 0.6rem;
+  }
+}

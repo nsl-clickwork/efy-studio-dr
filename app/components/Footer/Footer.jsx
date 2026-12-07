@@ -76,6 +76,7 @@ export default function Footer() {
           <div className={styles.footerLinks}>
             <Link href="/impressum" className={styles.footerLink}>{tr.impressum}</Link>
             <Link href="/datenschutz" className={styles.footerLink}>{tr.datenschutz}</Link>
+            <Link href="/agb" className={styles.footerLink}>{tr.agb}</Link>
             <a href={studioInfo.bookingUrl} target="_blank" rel="noopener noreferrer" className={styles.footerLink}>{tr.onlineBuchen}</a>
           </div>
         </div>
@@ -89,6 +90,7 @@ export default function Footer() {
         <div className={styles.footerLegal}>
           <Link href="/impressum" className={styles.footerLegalLink}>{tr.impressum}</Link>
           <Link href="/datenschutz" className={styles.footerLegalLink}>{tr.datenschutz}</Link>
+          <Link href="/agb" className={styles.footerLegalLink}>{tr.agb}</Link>
         </div>
       </div>
     </footer>

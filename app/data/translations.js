@@ -22,6 +22,7 @@ export const t = {
       kontakt: 'Kontakt',
       impressum: 'Impressum',
       datenschutz: 'Datenschutz',
+      agb: 'AGB',
       onlineBuchen: 'Online buchen',
       rights: 'Alle Rechte vorbehalten.',
     },
@@ -114,11 +115,11 @@ export const t = {
       includedItems: [
         'Kleine, persönliche Gruppen für maximale Betreuung',
         'Modernste Reformer & Studio-Equipment inklusive',
-        'Kostenlose Stornierung bis zu 24 Stunden vor Kursbeginn',
+        'Kostenlose Stornierung bis zu 12 Stunden vor Kursbeginn',
         'Matten, Handtücher & Erfrischungen vor Ort vorhanden',
       ],
       infoTitle: 'Gut zu wissen',
-      infoText: 'Alle Karten und Buchungen werden bequem online über unser Buchungssystem Eversports verwaltet. Karten sind ab Kaufdatum flexibel einlösbar.',
+      infoText: 'Alle Karten und Buchungen werden bequem online über unser Buchungssystem Eversports verwaltet. Gruppenkarten gelten ab Kaufdatum: 3er-Karte 4 Wochen, 5er-Karte 6 Wochen, 10er-Karte 14 Wochen.',
       contactCta: 'Individuelle Anfrage oder Fragen zu unseren Paketen?',
       contactBtn: 'Kontaktiere uns',
     },
@@ -156,7 +157,7 @@ export const t = {
       infoItems: [
         'Bitte sei 10 Minuten vor Kursbeginn im Studio.',
         'Matten und Equipment stellen wir kostenlos zur Verfügung.',
-        'Kostenlose Stornierung bis zu 24 Stunden vor Kursbeginn.',
+        'Kostenlose Stornierung bis zu 12 Stunden vor Kursbeginn.',
       ],
     },
 
@@ -185,6 +186,14 @@ export const t = {
         submit: 'Nachricht senden',
         success: 'Dein E-Mail-Programm wurde mit deiner Nachricht geöffnet – bitte dort noch auf „Senden“ klicken. Falls sich nichts geöffnet hat, schreib uns direkt an',
       },
+    },
+
+    agb: {
+      kicker: 'EFY STUDIOS',
+      title: 'Allgemeine Geschäftsbedingungen',
+      sub: 'Für Kurse, Trainings und Online-Angebote',
+      langNote: '',
+      stand: 'Stand:',
     },
 
     classDetail: {
@@ -220,6 +229,7 @@ export const t = {
       kontakt: 'Contact',
       impressum: 'Legal notice',
       datenschutz: 'Privacy policy',
+      agb: 'Terms & Conditions',
       onlineBuchen: 'Book online',
       rights: 'All rights reserved.',
     },
@@ -312,11 +322,11 @@ export const t = {
       includedItems: [
         'Small, intimate groups for maximum individualized attention',
         'State-of-the-art Reformers and premium equipment included',
-        'Free cancellation up to 24 hours prior to class',
+        'Free cancellation up to 12 hours prior to class',
         'Mats, towels & refreshments provided on-site',
       ],
       infoTitle: 'Good to know',
-      infoText: 'All class packs and passes are seamlessly managed via Eversports. Passes remain flexible from the date of purchase.',
+      infoText: 'All class packs and passes are seamlessly managed via Eversports. Group passes are valid from the date of purchase: 3-class pass 4 weeks, 5-class pass 6 weeks, 10-class pass 14 weeks.',
       contactCta: 'Have questions about bespoke packages or private sessions?',
       contactBtn: 'Contact us',
     },
@@ -354,7 +364,7 @@ export const t = {
       infoItems: [
         'Please arrive 10 minutes before the class starts.',
         'Mats and equipment are provided free of charge.',
-        'Free cancellation up to 24 hours before the class.',
+        'Free cancellation up to 12 hours before the class.',
       ],
     },
 
@@ -383,6 +393,14 @@ export const t = {
         submit: 'Send message',
         success: 'Your email app has opened with your message – please click "Send" there. If nothing opened, write to us directly at',
       },
+    },
+
+    agb: {
+      kicker: 'EFY STUDIOS',
+      title: 'Terms & Conditions',
+      sub: 'For classes, training sessions and online offers',
+      langNote: 'Our terms and conditions are available in German only. The German version below is legally binding.',
+      stand: 'Last updated:',
     },
 
     classDetail: {

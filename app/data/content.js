@@ -303,9 +303,9 @@ export const pricingCategories = [
         en: { badge: '3-class pack', name: '3 Reformer classes', desc: 'Three group classes for your Reformer practice.', note: '3 classes · €33 per session' },
       },
       {
-        price: '165 €',
-        de: { badge: '5er-Karte', name: '5 Reformer Kurse', desc: 'Fünf Kurse für eine regelmäßige Praxis.', note: '5 Kurse · 33 € pro Einheit' },
-        en: { badge: '5-class pack', name: '5 Reformer classes', desc: 'Five classes for a regular practice.', note: '5 classes · €33 per session' },
+        price: '160 €',
+        de: { badge: '5er-Karte', name: '5 Reformer Kurse', desc: 'Fünf Kurse für eine regelmäßige Praxis.', note: '5 Kurse · 32 € pro Einheit' },
+        en: { badge: '5-class pack', name: '5 Reformer classes', desc: 'Five classes for a regular practice.', note: '5 classes · €32 per session' },
       },
       {
         price: '300 €',
