@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import ScrollReveal from '@/app/components/ScrollReveal';
 import { studioInfo } from '@/app/data/content';
 import styles from './kontakt.module.css';
@@ -8,20 +8,55 @@ import { useLanguage } from '@/app/context/LanguageContext';
 import { t } from '@/app/data/translations';
 
 export default function KontaktPage() {
+  // idle | sending | sent | mailto | error
   const [formStatus, setFormStatus] = useState('idle');
+  const startedAt = useRef(0);
   const { lang } = useLanguage();
   const tr = t[lang].kontakt;
 
-  // No mail backend yet: hand the message to the visitor's email app, addressed to the studio
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    const data = new FormData(e.target);
-    const subjectLabel = tr.form.subjectOptions.find((opt) => opt.value === data.get('subject'))?.label;
+  useEffect(() => {
+    startedAt.current = Date.now();
+  }, []);
+
+  // Fallback when the server has no mail setup: hand the message to the visitor's email app
+  const openMailApp = (subjectLabel, data) => {
     const subject = `${subjectLabel} – ${data.get('name')}`;
     const body = `${data.get('message')}\n\n${data.get('name')}\n${data.get('email')}`;
-
     window.location.href = `mailto:${studioInfo.contact.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    setFormStatus('success');
+    setFormStatus('mailto');
+  };
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    const form = e.currentTarget;
+    const data = new FormData(form);
+    const subjectLabel = tr.form.subjectOptions.find((opt) => opt.value === data.get('subject'))?.label || '';
+
+    setFormStatus('sending');
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: data.get('name'),
+          email: data.get('email'),
+          subject: subjectLabel,
+          message: data.get('message'),
+          website: data.get('website'),
+          startedAt: startedAt.current,
+        }),
+      });
+      if (res.ok) {
+        form.reset();
+        setFormStatus('sent');
+      } else if (res.status === 503) {
+        openMailApp(subjectLabel, data);
+      } else {
+        setFormStatus('error');
+      }
+    } catch {
+      setFormStatus('error');
+    }
   };
 
   return (
@@ -91,20 +126,37 @@ export default function KontaktPage() {
                   <textarea id="message" name="message" rows="5" required placeholder={tr.form.messagePlaceholder}></textarea>
                 </div>
 
+                <div className={styles.honeypot} aria-hidden="true">
+                  <label htmlFor="website">{tr.form.honeypot}</label>
+                  <input type="text" id="website" name="website" tabIndex={-1} autoComplete="off" />
+                </div>
+
                 <button
                   type="submit"
                   className={`btn btn--dark ${styles.submitBtn}`}
                   id="contact-submit-btn"
+                  disabled={formStatus === 'sending'}
                 >
-                  {tr.form.submit}
+                  {formStatus === 'sending' ? tr.form.sending : tr.form.submit}
                 </button>
 
-                {formStatus === 'success' && (
-                  <div className={styles.successMessage}>
-                    {tr.form.success}{' '}
-                    <a href={`mailto:${studioInfo.contact.email}`}>{studioInfo.contact.email}</a>
-                  </div>
-                )}
+                <div aria-live="polite">
+                  {formStatus === 'sent' && (
+                    <div className={styles.successMessage}>{tr.form.sent}</div>
+                  )}
+                  {formStatus === 'mailto' && (
+                    <div className={styles.successMessage}>
+                      {tr.form.success}{' '}
+                      <a href={`mailto:${studioInfo.contact.email}`}>{studioInfo.contact.email}</a>
+                    </div>
+                  )}
+                  {formStatus === 'error' && (
+                    <div className={styles.errorMessage}>
+                      {tr.form.error}{' '}
+                      <a href={`mailto:${studioInfo.contact.email}`}>{studioInfo.contact.email}</a>
+                    </div>
+                  )}
+                </div>
               </form>
             </div>
           </ScrollReveal>

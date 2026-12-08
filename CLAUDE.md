@@ -56,6 +56,7 @@
   + /stundenplan : Lịch học trong tuần, bộ lọc ngày và lớp.
   + /ueber-uns : Vision + câu chuyện nhà sáng lập Eftychia (chưa có ảnh chân dung).
   + /kontakt : Form liên hệ, thông tin studio, Google Maps embed.
+  + /agb : AGB của khách (PDF Stand 13.11.2026), nội dung trong app/data/agb.js — giữ NGUYÊN VĂN tiếng Đức, không tự sửa câu chữ pháp lý. Bản EN chỉ hiển thị ghi chú "German only". Giá trong bảng AGB (mục 4) phải khớp với /preise (content.js); hủy lịch miễn phí đến 12 giờ trước.
 - Thông tin phòng tập chính thức (studioInfo trong app/data/content.js):
   + Tên: EFY STUDIOS (Boutique Pilates Berlin)
   + Địa chỉ: Curtiusstraße 9, 12205 Berlin (Lichterfelde West)
