@@ -25,7 +25,7 @@ export default function StundenplanClient() {
         <div className={styles.scheduleInner}>
           <ScrollReveal>
             <div className={styles.widgetFallback}>
-              <h3>{tr.widgetTitle}</h3>
+              <h2>{tr.widgetTitle}</h2>
               <p>{tr.widgetText}</p>
               <a
                 href={studioInfo.bookingUrl}
@@ -39,7 +39,7 @@ export default function StundenplanClient() {
             </div>
 
             <div className={styles.info}>
-              <h4>{tr.infoTitle}</h4>
+              <h3>{tr.infoTitle}</h3>
               <ul>
                 {tr.infoItems.map((item, i) => (
                   <li key={i}>{item}</li>

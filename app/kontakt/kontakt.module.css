@@ -59,7 +59,7 @@
 .infoGroup .kicker {
   display: block;
   margin-bottom: 0.5rem;
-  color: var(--taupe);
+  color: var(--brown);
 }
 
 .infoGroup p, .infoGroup a {
@@ -95,7 +95,7 @@
   font-size: 0.85rem;
   letter-spacing: 1px;
   text-transform: uppercase;
-  color: var(--taupe);
+  color: var(--brown);
 }
 
 .formGroup input,

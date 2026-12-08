@@ -54,7 +54,8 @@
   margin-bottom: var(--space-xl);
 }
 
-.widgetFallback h3 {
+.widgetFallback h2 {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
   font-style: italic;
   margin-bottom: var(--space-sm);
 }
@@ -74,7 +75,8 @@
   border-radius: var(--radius-md);
 }
 
-.info h4 {
+.info h3 {
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
   color: var(--sand);
   margin-bottom: var(--space-sm);
   font-style: italic;

@@ -88,7 +88,7 @@
 
 .cardSub {
   font-size: 0.85rem;
-  color: var(--taupe);
+  color: var(--brown);
   margin-bottom: var(--space-sm);
   font-style: italic;
 }
@@ -103,7 +103,7 @@
   display: flex;
   gap: 0.5rem;
   font-size: 0.8rem;
-  color: var(--taupe);
+  color: var(--brown);
   margin-bottom: var(--space-sm);
 }
 
