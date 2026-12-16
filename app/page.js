@@ -361,14 +361,24 @@ export default function HomePage() {
               </div>
             </ScrollReveal>
           </div>
+          {/* No embedded map: the Datenschutzerklärung (Ziffer 10) only allows an external link */}
           <ScrollReveal direction="right" delay={0.2} className={styles.locationMap}>
-              <iframe
-                src="https://www.google.com/maps?q=Curtiusstra%C3%9Fe+9,+12205+Berlin&hl=de&z=15&output=embed"
-                allowFullScreen
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                title="EFY STUDIOS Standort"
-              />
+            <a
+              href={studioInfo.googleMapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={styles.mapCard}
+              id="location-map-link"
+            >
+              <svg className={styles.mapPin} viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z" fill="none" stroke="currentColor" strokeWidth="1" />
+                <circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" strokeWidth="1" />
+              </svg>
+              <span className={styles.mapStreet}>{studioInfo.address.street}</span>
+              <span className={styles.mapCity}>{studioInfo.address.zip} {studioInfo.address.city} · {studioInfo.address.area}</span>
+              <span className="link-arrow">{tr.location.mapCta}</span>
+              <span className={styles.mapNote}>{tr.location.mapNote}</span>
+            </a>
           </ScrollReveal>
           </div>
         </section>

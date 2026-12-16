@@ -55,8 +55,12 @@
   + /preise : 6 tab — Gruppe Reformer, Gruppe Matte & Barre, Solo, Duo, Neukund:innen, Online (12 €).
   + /stundenplan : Lịch học trong tuần, bộ lọc ngày và lớp.
   + /ueber-uns : Vision + câu chuyện nhà sáng lập Eftychia (chưa có ảnh chân dung).
-  + /kontakt : Form liên hệ, thông tin studio, Google Maps embed.
-  + /agb : AGB của khách (PDF Stand 13.11.2026), nội dung trong app/data/agb.js — giữ NGUYÊN VĂN tiếng Đức, không tự sửa câu chữ pháp lý. Bản EN chỉ hiển thị ghi chú "German only". Giá trong bảng AGB (mục 4) phải khớp với /preise (content.js); hủy lịch miễn phí đến 12 giờ trước.
+  + /kontakt : Form liên hệ, thông tin studio.
+  + /agb, /impressum, /datenschutz : văn bản pháp lý của luật sư (PDF), dữ liệu trong app/data/agb.js, impressum.js, datenschutz.js, render bằng app/components/LegalPage. Giữ NGUYÊN VĂN tiếng Đức, không tự sửa câu chữ pháp lý; bản EN chỉ hiển thị ghi chú "German only". Giá trong bảng AGB (mục 4) phải khớp với /preise (content.js); hủy lịch miễn phí đến 12 giờ trước.
+- Quy tắc DSGVO (theo Datenschutzerklärung — site phải khớp văn bản, KHÔNG được làm khác):
+  + KHÔNG nhúng Google Maps (iframe) — chỉ được dùng link ngoài (Ziffer 10).
+  + KHÔNG tải font/script/ảnh từ server bên thứ ba (Google Fonts…) — font tự host qua next/font trong app/layout.js.
+  + KHÔNG thêm analytics, pixel, cookie không cần thiết, embed (YouTube, Instagram…) hoặc dịch vụ mới khi chưa có Datenschutz cập nhật + consent.
 - Thông tin phòng tập chính thức (studioInfo trong app/data/content.js):
   + Tên: EFY STUDIOS (Boutique Pilates Berlin)
   + Địa chỉ: Curtiusstraße 9, 12205 Berlin (Lichterfelde West)

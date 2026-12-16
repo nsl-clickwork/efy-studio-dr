@@ -1,4 +1,5 @@
-import AgbClient from './AgbClient';
+import LegalPage from '@/app/components/LegalPage/LegalPage';
+import { agb } from '@/app/data/agb';
 
 export const metadata = {
   title: 'AGB',
@@ -6,5 +7,5 @@ export const metadata = {
 };
 
 export default function AgbPage() {
-  return <AgbClient />;
+  return <LegalPage doc={agb} trKey="agb" />;
 }

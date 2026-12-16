@@ -1,7 +1,25 @@
+import { Cormorant_Garamond, Jost } from 'next/font/google';
 import '@/app/globals.css';
 import Navbar from '@/app/components/Navbar/Navbar';
 import Footer from '@/app/components/Footer/Footer';
 import Providers from '@/app/components/Providers';
+
+// Fonts are downloaded at build time and served from our own domain:
+// visitors' browsers never contact Google (required by the Datenschutzerklärung).
+const cormorant = Cormorant_Garamond({
+  subsets: ['latin', 'latin-ext'],
+  weight: ['300', '400', '500'],
+  style: ['normal', 'italic'],
+  variable: '--font-cormorant',
+  display: 'swap',
+});
+
+const jost = Jost({
+  subsets: ['latin', 'latin-ext'],
+  weight: ['300', '400', '500'],
+  variable: '--font-jost',
+  display: 'swap',
+});
 
 export const viewport = {
   themeColor: '#1E1812',
@@ -47,7 +65,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="de">
+    <html lang="de" className={`${cormorant.variable} ${jost.variable}`}>
       <head>
         <script
           type="application/ld+json"

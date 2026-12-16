@@ -66,6 +66,21 @@
   margin-bottom: 1rem;
 }
 
+.section a {
+  color: var(--brown);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+.intro {
+  max-width: none;
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--dark);
+  margin-bottom: var(--space-lg);
+}
+
 .tableWrap {
   overflow-x: auto;
   margin: var(--space-sm) 0 var(--space-md);

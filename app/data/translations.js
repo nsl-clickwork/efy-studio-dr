@@ -83,6 +83,8 @@ export const t = {
         title: 'Unser Studio',
         route: 'Route planen',
         email: 'E-Mail schreiben',
+        mapCta: 'In Google Maps öffnen',
+        mapNote: 'Externer Link – Google Maps öffnet sich in einem neuen Tab.',
       },
       finalCta: {
         title: 'Deine erste Stunde.',
@@ -200,6 +202,22 @@ export const t = {
       stand: 'Stand:',
     },
 
+    impressum: {
+      kicker: 'EFY STUDIOS',
+      title: 'Impressum',
+      sub: 'Anbieterkennzeichnung nach § 5 DDG',
+      langNote: '',
+      stand: 'Stand:',
+    },
+
+    datenschutz: {
+      kicker: 'EFY STUDIOS',
+      title: 'Datenschutzerklärung',
+      sub: 'Informationen zur Verarbeitung personenbezogener Daten',
+      langNote: '',
+      stand: 'Stand:',
+    },
+
     classDetail: {
       dauer: 'Dauer',
       gruppe: 'Gruppengröße',
@@ -294,6 +312,8 @@ export const t = {
         title: 'Our Studio',
         route: 'Get directions',
         email: 'Send an email',
+        mapCta: 'Open in Google Maps',
+        mapNote: 'External link – Google Maps opens in a new tab.',
       },
       finalCta: {
         title: 'Your first class.',
@@ -408,6 +428,22 @@ export const t = {
       title: 'Terms & Conditions',
       sub: 'For classes, training sessions and online offers',
       langNote: 'Our terms and conditions are available in German only. The German version below is legally binding.',
+      stand: 'Last updated:',
+    },
+
+    impressum: {
+      kicker: 'EFY STUDIOS',
+      title: 'Legal notice',
+      sub: 'Provider identification under § 5 DDG',
+      langNote: 'Our legal notice (Impressum) is available in German only.',
+      stand: 'Last updated:',
+    },
+
+    datenschutz: {
+      kicker: 'EFY STUDIOS',
+      title: 'Privacy policy',
+      sub: 'How we process personal data',
+      langNote: 'Our privacy policy is available in German only. The German version below applies.',
       stand: 'Last updated:',
     },
 
