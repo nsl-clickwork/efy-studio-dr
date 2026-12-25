@@ -102,6 +102,23 @@ video {
   display: block;
 }
 
+/* Background videos are decorative (no `controls`): hide the play/pause
+   overlay some browsers (Safari/WebKit) draw on top anyway.
+   One selector per rule: an unknown pseudo-element would drop the whole list. */
+video:not([controls])::-webkit-media-controls {
+  display: none !important;
+}
+video:not([controls])::-webkit-media-controls-overlay-play-button {
+  display: none !important;
+}
+video:not([controls])::-webkit-media-controls-start-playback-button {
+  display: none !important;
+  -webkit-appearance: none;
+}
+video:not([controls])::-webkit-media-controls-panel {
+  display: none !important;
+}
+
 a {
   color: inherit;
   text-decoration: none;

@@ -28,6 +28,9 @@ export default function ClassDetailClient({ slug }) {
             loop
             muted
             playsInline
+            disablePictureInPicture
+            disableRemotePlayback
+            aria-hidden="true"
             style={{ width: '100%', height: '100%', objectFit: 'cover', position: 'absolute', inset: 0, zIndex: 0 }}
           />
         ) : (

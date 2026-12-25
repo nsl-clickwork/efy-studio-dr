@@ -71,6 +71,9 @@ export default function HomePage() {
             loop
             muted
             playsInline
+            disablePictureInPicture
+            disableRemotePlayback
+            aria-hidden="true"
             className={styles.heroVideo}
             style={{ width: '100%', height: '100%', objectFit: 'cover' }}
           />
@@ -197,6 +200,9 @@ export default function HomePage() {
             loop
             muted
             playsInline
+            disablePictureInPicture
+            disableRemotePlayback
+            aria-hidden="true"
             style={{ width: '100%', height: '100%', objectFit: 'cover' }}
           />
         </ScrollReveal>
@@ -227,6 +233,9 @@ export default function HomePage() {
             loop
             muted
             playsInline
+            disablePictureInPicture
+            disableRemotePlayback
+            aria-hidden="true"
             style={{ width: '100%', height: '100%', objectFit: 'cover', transform: 'scale(1.02)' }}
           />
         </ScrollReveal>
@@ -251,6 +260,9 @@ export default function HomePage() {
             loop
             muted
             playsInline
+            disablePictureInPicture
+            disableRemotePlayback
+            aria-hidden="true"
             style={{ width: '100%', height: '100%', objectFit: 'cover' }}
           />
         </ScrollReveal>
@@ -287,6 +299,9 @@ export default function HomePage() {
                     loop
                     muted
                     playsInline
+                    disablePictureInPicture
+                    disableRemotePlayback
+                    aria-hidden="true"
                     style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                   />
                 ) : (
